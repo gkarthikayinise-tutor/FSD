@@ -37,3 +37,148 @@ We can develop this step by step:
 6. Develop billing and sales.
 7. Add dashboard and reports.
 8. Implement advanced features.
+
+## **1. Technology stack**
+
+| Technology           | Purpose                   |
+| -------------------- | ------------------------- |
+| Java 17 or 21        | Programming language      |
+| Spring Boot          | Backend development       |
+| Spring MVC           | Request handling          |
+| Spring Data JPA      | Database operations       |
+| Spring Security      | Login and authorization   |
+| MySQL                | Database                  |
+| HTML, CSS, Bootstrap | Frontend                  |
+| JavaScript           | Client-side functionality |
+| Maven                | Dependency management     |
+| Postman              | API testing               |
+| Eclipse / STS        | Development IDE           |
+
+## **2. Complete project roadmap**
+
+1. **Phase 1 – Project Setup**
+   - Create Spring Boot project
+   - Configure Maven dependencies
+   - Configure MySQL connection
+   - Understand project folder structure
+2. **Phase 2 – Database Design**
+   - Admin table
+   - User table
+   - Medicine table
+   - Category table
+   - Supplier table
+   - Purchase table
+   - Sales table
+   - Sales details table
+3. **Phase 3 – Login and Security**
+   - Admin login
+   - Pharmacist login
+   - Customer registration
+   - Password encryption
+   - Role-based access
+4. **Phase 4 – Medicine Management**
+   - Add medicine
+   - Update medicine
+   - Delete medicine
+   - View medicine
+   - Search medicine
+   - Manage medicine categories
+5. **Phase 5 – Supplier and Purchase Management**
+   - Add suppliers
+   - Manage supplier details
+   - Record medicine purchases
+   - Automatically update stock
+6. **Phase 6 – Inventory Management**
+   - Available stock
+   - Low-stock alerts
+   - Expiry-date tracking
+   - Batch number management
+   - Expired medicine reports
+7. **Phase 7 – Sales and Billing**
+   - Search medicines
+   - Add medicines to cart
+   - Calculate quantity and price
+   - Generate customer bills
+   - Automatically reduce stock
+8. **Phase 8 – Advanced Features**
+   - Barcode scanning
+   - Medicine expiry notifications
+   - Sales analytics dashboard
+   - Stock demand prediction
+   - Prescription upload
+9. **Phase 9 – Reports and Testing**
+   - Daily sales report
+   - Monthly sales report
+   - Stock report
+   - Purchase report
+   - Unit testing and integration testing
+10. **Phase 10 – Deployment**
+    - Final UI design
+    - Bug fixing
+    - Database backup
+    - Deploy the application
+    - Prepare project documentation
+
+## **3. Suggested project folder structure**
+
+```
+medical-store-management
+│
+├── src/main/java/com/medicalstore
+│   │
+│   ├── controller
+│   ├── service
+│   ├── repository
+│   ├── entity
+│   ├── dto
+│   ├── config
+│   ├── security
+│   └── MedicalStoreApplication.java
+│
+├── src/main/resources
+│   ├── static
+│   │   ├── css
+│   │   ├── js
+│   │   └── images
+│   │
+│   ├── templates
+│   └── application.properties
+│
+└── pom.xml
+```
+
+## **4. Database tables**
+
+| Table            | Purpose                             |
+| ---------------- | ----------------------------------- |
+| users            | User login details                  |
+| roles            | Admin, pharmacist, customer         |
+| medicines        | Medicine information                |
+| categories       | Medicine categories                 |
+| suppliers        | Supplier information                |
+| medicine_batches | Batch number, expiry date, quantity |
+| purchases        | Purchase records                    |
+| purchase_details | Purchased medicines                 |
+| sales            | Customer billing                    |
+| sales_details    | Sold medicine details               |
+| prescriptions    | Uploaded prescriptions              |
+
+**Important:** Maintain medicine batches separately so that the system can track different expiry dates and stock quantities for the same medicine.
+
+## **5. Development timeline**
+
+Suggested 8-week development plan:
+
+| Week | Development                    |
+| ---- | ------------------------------ |
+| 1    | Project setup and database     |
+| 2    | Login and registration         |
+| 3    | Medicine CRUD and supplier     |
+| 4    | Purchase and inventory         |
+| 5    | Sales and billing              |
+| 6    | Expiry alerts and barcode      |
+| 7    | Dashboard and stock prediction |
+| 8    | Testing and deployment         |
+
+
+
