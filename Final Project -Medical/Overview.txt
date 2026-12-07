@@ -1,0 +1,39 @@
+Project title
+Smart Medical Store Management System with Intelligent Inventory Management
+Technology stack
+Component	Technology
+Frontend	HTML, CSS, JavaScript
+Backend	Java (JSP / Servlet)
+Database	MySQL
+Connectivity	JDBC
+IDE	Eclipse / Spring Tool Suite
+Server	Apache Tomcat
+
+New features to make your project unique
+1. Medicine Expiry Alert – Automatically identify medicines nearing expiry.
+2. Smart Stock Prediction – Analyze previous sales to identify medicines that need restocking.
+3. Barcode Scanner – Scan medicine barcodes to retrieve product details.
+4. Online Prescription Upload – Customers can upload prescriptions.
+5. Low Stock Notification – Alert the administrator when stock reaches the minimum level.
+6. Sales Analytics Dashboard – Display daily, weekly, and monthly sales reports.
+7. Role-Based Login – Separate Admin, Pharmacist, and Customer access.
+Main modules
+- Admin Login
+- Medicine Management
+- Supplier Management
+- Purchase Management
+- Sales and Billing
+- Inventory Management
+- Expiry Management
+- Customer Management
+- Reports and Dashboard
+Development plan
+We can develop this step by step:
+1. Create Java project in Eclipse.
+2. Create MySQL database and tables.
+3. Develop login and registration.
+4. Implement medicine CRUD operations.
+5. Implement stock and expiry alerts.
+6. Develop billing and sales.
+7. Add dashboard and reports.
+8. Implement advanced features.
